@@ -1,0 +1,11 @@
+# Se queda en este ordenador: el libro original, el texto completo, las pruebas y las notas
+original/
+texto.md
+CLAUDE.md
+bocetos/
+hojas/
+capitulo-1.html
+paraguas.html
+herramientas/separar-*.mjs
+.claude/
+.DS_Store

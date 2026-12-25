@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dasein</title>
+<meta name="claude:search" content="Dasein: relato ilustrado convertido en una película de papel recortado. Se pulsa empezar y se ve sola, con música, o se recorre a mano con la rueda, el dedo o las flechas. Nueve capítulos sobre una chica y un chico que se conocen viendo fuegos artificiales. Libro interactivo, cuento animado.">
+<meta name="description" content="Una chica y un chico se conocen viendo fuegos artificiales. Un relato ilustrado convertido en una película de papel.">
+<meta property="og:type" content="website"><meta property="og:title" content="Dasein"><meta property="og:locale" content="es_ES">
+<meta property="og:description" content="Una chica y un chico se conocen viendo fuegos artificiales. Una película de papel, para ver con sonido.">
+<meta property="og:url" content="https://danieljimenezprojects.github.io/dasein/"><meta property="og:image" content="https://danieljimenezprojects.github.io/dasein/pelicula/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f6ecd8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f6ecd8'/%3E%3Cpath d='M9 11l13-3 2 12-13 4z' fill='%23ff3b30'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="pelicula/pelicula.css">
+</head>
+<body>
+<canvas id="mundo" aria-hidden="true"></canvas>
+<div id="velo" aria-hidden="true"></div>
+<main>
+ <header><h1>Dasein</h1><button id="empezar" type="button" disabled>cargando…</button></header>
+ <section data-c="0">
+  <h2>Introducción</h2>
+  <p class="narra"><span>Pasa, siéntate.</span> <span>Esto es una hoja en blanco, y todavía no ha pasado nada.</span></p>
+  <p class="narra"><span>Si se dobla un poco, sale una colina.</span> <span>Detrás de una colina siempre cabe otra.</span></p>
+  <p class="narra"><span>Ahora atardece.</span> <span>No hay prisa: el papel tarda un poco en hacerse de noche.</span></p>
+  <p class="narra"><span>La luna se cuelga de un hilo.</span> <span>Las estrellas se pinchan una a una, con cuidado.</span></p>
+  <p class="narra"><span>Ya tenemos noche.</span> <span>Falta quien la mire.</span></p>
+  <p class="narra"><span>Aquí están: una chica y un chico, sentados en el césped.</span> <span>No se conocen.</span></p>
+  <p class="narra"><span>Han venido a ver los fuegos.</span> <span>Chsss. Ya empiezan.</span></p>
+ </section>
+ <section data-c="1">
+  <h2>¿Y si lo familiar dejara de serlo?</h2>
+  <p class="narra"><span>Lo que viene ahora lo cuenta ella.</span> <span>Él está a su lado y no dice nada.</span></p>
+  <p class="ella"><span>Creo que estamos mandando señales a los dioses.</span> <span>¿Qué podría ser, si no?</span></p>
+  <p class="ella"><span>Unos ríen. Hay quien mira como si sus ojos fueran cámaras fotográficas.</span> <span>Yo era de los últimos.</span></p>
+  <p class="ella"><span>Me acompañaba un desconocido.</span> <span>Ese chico fue agradable conmigo esa noche.</span></p>
+  <p class="narra"><span>A él le acaba de caer un confeti en la cabeza.</span> <span>No se ha enterado. Ella sí.</span></p>
+  <p class="ella"><span>En algún momento de la noche me rozó la piel.</span> <span>Me gustó.</span></p>
+  <p class="ella"><span>No hizo nada.</span></p>
+  <p class="ella"><span>Las luces ya no seguían un orden.</span> <span>Se acercaba el final.</span></p>
+  <p class="ella"><span>Me di cuenta</span> <span>de que después tendría que pasar algo.</span></p>
+ </section>
+ <section data-c="2">
+  <h2>¿Libertad o mera existencia?</h2>
+  <p class="narra"><span>Se apagaron los fuegos y cada uno se fue a su casa.</span> <span>Vino el otoño.</span></p>
+  <p class="narra"><span>Es otro día.</span> <span>Ella está sola, delante de un lago pequeño.</span></p>
+  <p class="narra"><span>Ha venido a mirar el agua.</span> <span>El agua, de momento, no ha dicho nada.</span></p>
+  <p class="ella"><span>Siempre fui una romántica.</span> <span>Escribía poesía mientras las demás la recibían.</span></p>
+  <p class="ella"><span>Ese día las hojas también giraban,</span> <span>como si una especie de magia controlara todo.</span></p>
+  <p class="ella"><span>Era libre. Podía coger esa hoja.</span> <span>Nadie podía impedírmelo.</span></p>
+  <p class="ella"><span>Entonces me di cuenta</span> <span>de que no era más que una hoja mojada.</span></p>
+  <p class="ella"><span>Había pisado cientos de ellas antes de llegar al lago.</span> <span>Esa hoja tampoco era especial.</span></p>
+ </section>
+ <section data-c="3">
+  <h2>Hoy toca seguir el horizonte</h2>
+  <p class="narra"><span>Ella deja la hoja en el agua.</span> <span>Lejos de allí, un coche va camino del mar.</span></p>
+  <p class="narra"><span>Dentro va él, el chico de los fuegos, con sus padres.</span> <span>Ahora habla él.</span></p>
+  <p class="el"><span>Todavía no se notaba el olor salado.</span> <span>El motor del coche era silencioso, la familia también lo era.</span></p>
+  <p class="el"><span>Iba a empezar la universidad</span> <span>y, además, en otra ciudad.</span></p>
+  <p class="el"><span>Mis padres se mostraban diferentes conmigo,</span> <span>como actores que no saben qué papel representar.</span></p>
+  <p class="el"><span>Prefiero vivir en el futuro,</span> <span>allí es todo más moldeable.</span></p>
+  <p class="el"><span>Llegamos a la playa.</span> <span>Mi padre siempre avisaba a mi madre. Ella siempre sonreía.</span></p>
+  <p class="el"><span>La playa y el mar ya son bonitos.</span> <span>¿Por qué no iba a sonreír?</span></p>
+ </section>
+ <section data-c="4">
+  <h2>Sin amarres, sin amar es...</h2>
+  <p class="narra"><span>Se guarda el sol y se enciende una lámpara.</span> <span>Es la habitación de ella, y vuelve a hablar ella.</span></p>
+  <p class="ella"><span>Estoy.</span> <span>Me rodean muebles.</span></p>
+  <p class="ella"><span>Estoy llorando. Pierdo el sueño.</span> <span>Creo que es por otras vidas.</span> <span>La mía no sale de mi piel.</span></p>
+  <p class="ella"><span>Pienso en personas que no merecen ser molestadas.</span></p>
+  <p class="ella"><span>Yo también amé una vez.</span></p>
+  <p class="ella"><span>Susurro «Te quiero» al aire.</span> <span>Nadie responde.</span></p>
+  <p class="ella"><span>Yo también me quedé</span> <span>sin amarres.</span></p>
+ </section>
+ <section data-c="5">
+  <h2>Se me olvidaron los recuerdos de tanto imaginarte</h2>
+  <p class="narra"><span>En otra ciudad, él cierra los ojos.</span> <span>Y la imagina.</span></p>
+  <p class="el"><span>Te imagino ahora, mirándome con esos ojos.</span> <span>En ellos gira aquella hoja que un día te pareció especial.</span></p>
+  <p class="el"><span>Yo respeté el sonido de aquellos fuegos artificiales</span> <span>mientras contuve el roce de quien no puede evitarlo.</span></p>
+  <p class="el"><span>La imaginación se desata.</span> <span>Se convierte en miles de caballos galopando.</span></p>
+  <p class="narra"><span>Uno se ha parado a comer hierba.</span> <span>Siempre hay uno.</span></p>
+  <p class="el"><span>No me importa no conocerte.</span> <span>Hagamos una locura.</span></p>
+ </section>
+ <section data-c="6">
+  <h2>Todos quieren estar cerca del cielo, pero cada cielo es diferente</h2>
+  <p class="narra"><span>Un día él volvió de la otra ciudad.</span> <span>Quedaron. Y volvieron a quedar.</span></p>
+  <p class="narra"><span>Hoy toca cafetería.</span> <span>Los dos se han traído un pincel. Ninguno pregunta.</span></p>
+  <p class="ella"><span>Después de aquellos fuegos artificiales,</span> <span>esta es la tercera vez que quedamos.</span></p>
+  <p class="ella"><span>La luz amarilla de las farolas, el frío propio de la estación…</span> <span>Vuelvo a notar calidez mientras estoy con él.</span></p>
+  <p class="ella"><span>Para él solo existe un tú.</span> <span>Ese «tú» ciego de los primeros amores, que son todo ilusión.</span></p>
+  <p class="ella"><span>Me está mirando fijamente,</span> <span>como si quisiera adivinar mis pensamientos.</span></p>
+  <p class="ella"><span>Yo sigo sin decirle lo que pienso.</span></p>
+ </section>
+ <section data-c="7">
+  <h2>No por ser evidente, está a la vista</h2>
+  <p class="narra"><span>Pasan los días, y se van acostumbrando el uno al otro.</span> <span>Llueve. Sobre todo encima de ella.</span></p>
+  <p class="narra"><span>A él, a dos pasos, le da el sol.</span> <span>Estira el brazo, para mojarse un poco con ella.</span></p>
+  <p class="ella"><span>Pensé que el paraguas me cubría de la lluvia,</span> <span>y era el paraguas el que llovía.</span></p>
+  <p class="ella"><span>Hay días que la calidez molesta.</span></p>
+  <p class="ella"><span>Este chico empieza a ser una parte necesaria de mí;</span> <span>como un brazo, como una mano.</span></p>
+  <p class="ella"><span>Me he acostumbrado tanto a sus molestias</span> <span>que las echo de menos.</span></p>
+  <p class="ella"><span>Piensa que le odio,</span> <span>porque no entiende qué me pasa.</span></p>
+ </section>
+ <section data-c="8">
+  <h2>Cuando te dejas llevar por el corazón, se desconocen las consecuencias</h2>
+  <p class="narra"><span>Otra noche. La ciudad se ha puesto roja.</span> <span>Ella se asoma al borde. Al otro lado está él.</span></p>
+  <p class="ella"><span>Me siento vacía,</span> <span>con un leve sentimiento de tristeza.</span></p>
+  <p class="ella"><span>Allí estás tú,</span> <span>esperándome como al final de una comedia romántica barata.</span></p>
+  <p class="ella"><span>Me voy a olvidar de mis filosofías sobre el ser humano</span> <span>para entonces, ser feliz.</span></p>
+  <p class="ella"><span>Nos haremos daño.</span> <span>Lo sé.</span></p>
+  <p class="ella"><span>Me entrego a ti, desconocido, para que me des sentido.</span> <span>Ya me preocuparé cuando me lo quites.</span></p>
+  <p class="narra"><span>Y salta.</span></p>
+ </section>
+ <section data-c="9">
+  <h2>Tú</h2>
+  <p class="narra"><span>Al otro lado del salto hay una playa.</span> <span>Hace frío, y están los dos.</span></p>
+  <p class="narra"><span>Ella ha traído sus pinturas.</span> <span>Él se ha sentado encima de la azul. Aún no lo sabe.</span></p>
+  <p class="ella"><span>Las alturas siempre me dieron vértigo.</span></p>
+  <p class="ella"><span>Nunca me gustó la playa,</span> <span>pero aquí estoy pisando la arena contigo.</span></p>
+  <p class="ella"><span>Hace demasiado frío en esta playa</span> <span>para no estar los dos juntos.</span></p>
+  <p class="ella"><span>Quiero que te acerques más.</span></p>
+  <p class="ella"><span>Sé lo que piensas y sabes lo que pienso.</span> <span>Aun así, esperas.</span></p>
+  <p class="ella"><span>Toca un tú y yo,</span> <span>a unos labios pegados.</span></p>
+ </section>
+</main>
+<nav><button id="marcha" type="button" hidden>parar</button><button id="sonido" type="button" aria-pressed="false">poner sonido</button></nav>
+<script src="pelicula/recortes.js"></script>
+<script src="pelicula/papel.js"></script>
+<script src="pelicula/sonido.js"></script>
+<script src="pelicula/escenas.js"></script>
+<script src="pelicula/pelicula.js"></script>
+</body>
+</html>
